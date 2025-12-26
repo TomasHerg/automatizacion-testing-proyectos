@@ -1,0 +1,315 @@
+[
+  {
+    "description": "  Como usuario, quiero ingresar al sistema para acceder a la página de inicio.",
+    "elements": [
+      {
+        "description": "",
+        "id": "login-del-usuario;el-usuario-se-logea-correctamente",
+        "keyword": "Scenario",
+        "line": 4,
+        "name": "El usuario se logea correctamente",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "el usuario entra a la url \"https://cs.uns.edu.ar/~mll/temp/testing/examen/login.html\"",
+            "match": {
+              "location": "tests\\steps\\homepage.steps.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 922560399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "el usuario pone de nombre \"dumbridge\" y de contraseña \"tomriddle\"",
+            "match": {
+              "location": "tests\\steps\\homepage.steps.js:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 362158500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 10,
+            "name": "estamos parados en la pagina de inicio \"https://cs.uns.edu.ar/~mll/temp/testing/examen/inicio.html\"",
+            "match": {
+              "location": "tests\\steps\\homepage.steps.js:40"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 274321800
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-del-usuario;el-usuario-no-puede-logearse-con-contraseña-incorrecta",
+        "keyword": "Scenario",
+        "line": 12,
+        "name": "El usuario no puede logearse con contraseña incorrecta",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 14,
+            "name": "el usuario entra a la url de login \"https://cs.uns.edu.ar/~mll/temp/testing/examen/login.html\"",
+            "match": {
+              "location": "tests\\steps\\homepage.steps.js:48"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 906209599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 16,
+            "name": "el usuario pone de nombre \"dumbridge\" y de contraseña incorrecta \"1234\"",
+            "match": {
+              "location": "tests\\steps\\homepage.steps.js:61"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 331659999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 18,
+            "name": "seguimos en la misma url \"https://cs.uns.edu.ar/~mll/temp/testing/examen/login.html\"",
+            "match": {
+              "location": "tests\\steps\\homepage.steps.js:81"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 250969900,
+              "error_message": "AssertionError [ERR_ASSERTION]: Expected to be at https://cs.uns.edu.ar/~mll/temp/testing/examen/login.html but found https://cs.uns.edu.ar/~mll/temp/testing/examen/inicio.html\n    + expected - actual\n\n    -https://cs.uns.edu.ar/~mll/temp/testing/examen/inicio.html\n    +https://cs.uns.edu.ar/~mll/temp/testing/examen/login.html\n\n    at World.<anonymous> (C:\\Users\\Tomas\\UNS\\Verificacion y Validacion de Software\\tarea 9 - cucumber\\tests\\steps\\homepage.steps.js:85:12)"
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-del-usuario;el-usuario-no-puede-logearse-con-contraseña-vacía",
+        "keyword": "Scenario",
+        "line": 20,
+        "name": "El usuario no puede logearse con contraseña vacía",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 22,
+            "name": "el usuario entra a la url de login a \"https://cs.uns.edu.ar/~mll/temp/testing/examen/login.html\"",
+            "match": {
+              "location": "tests\\steps\\homepage.steps.js:99"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 912167900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 24,
+            "name": "el usuario pone de nombre \"dumbridge\" y la contraseña vacía",
+            "match": {
+              "location": "tests\\steps\\homepage.steps.js:112"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 245864800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 26,
+            "name": "no pudimos acceder y seguimos en la misma url \"https://cs.uns.edu.ar/~mll/temp/testing/examen/login.html\"",
+            "match": {
+              "location": "tests\\steps\\homepage.steps.js:128"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 258073599,
+              "error_message": "AssertionError [ERR_ASSERTION]: Expected text 'Atención: El password no puede estar vacío' but found 'Atención: El password no puede estar vació'\n    + expected - actual\n\n    -Atención: El password no puede estar vació\n    +Atención: El password no puede estar vacío\n\n    at World.<anonymous> (C:\\Users\\Tomas\\UNS\\Verificacion y Validacion de Software\\tarea 9 - cucumber\\tests\\steps\\homepage.steps.js:139:12)"
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-del-usuario;el-usuario-no-puede-logearse-con-usuario-incorrecto",
+        "keyword": "Scenario",
+        "line": 29,
+        "name": "El usuario no puede logearse con usuario incorrecto",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 31,
+            "name": "el usuario entra a la url del login \"https://cs.uns.edu.ar/~mll/temp/testing/examen/login.html\"",
+            "match": {
+              "location": "tests\\steps\\homepage.steps.js:152"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 848965000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 33,
+            "name": "el usuario pone de nombre incorrecto \"Harry\" y de contraseña \"tomriddle\"",
+            "match": {
+              "location": "tests\\steps\\homepage.steps.js:165"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 300076500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 35,
+            "name": "seguimos en la misma url de login \"https://cs.uns.edu.ar/~mll/temp/testing/examen/login.html\"",
+            "match": {
+              "location": "tests\\steps\\homepage.steps.js:185"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 292662000
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-del-usuario;el-usuario-vacío-no-puede-logearse",
+        "keyword": "Scenario",
+        "line": 37,
+        "name": "El usuario vacío no puede logearse",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 39,
+            "name": "el usuario entra a la url de login en \"https://cs.uns.edu.ar/~mll/temp/testing/examen/login.html\"",
+            "match": {
+              "location": "tests\\steps\\homepage.steps.js:210"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 888899800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 41,
+            "name": "el usuario no pone nombre y la contraseña \"tomriddle\"",
+            "match": {
+              "location": "tests\\steps\\homepage.steps.js:223"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 243629200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 43,
+            "name": "no pudimos acceder y seguimos en la misma url que antes \"https://cs.uns.edu.ar/~mll/temp/testing/examen/login.html\"",
+            "match": {
+              "location": "tests\\steps\\homepage.steps.js:239"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 256308599
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-del-usuario;el-usuario-vacío-con-contraseña-vacía-no-puede-logearse",
+        "keyword": "Scenario",
+        "line": 45,
+        "name": "El usuario vacío con contraseña vacía no puede logearse",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 47,
+            "name": "el usuario entra a la url de login en la página \"https://cs.uns.edu.ar/~mll/temp/testing/examen/login.html\"",
+            "match": {
+              "location": "tests\\steps\\homepage.steps.js:263"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 871433200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 49,
+            "name": "el usuario no pone nombre y la contraseña vacía",
+            "match": {
+              "location": "tests\\steps\\homepage.steps.js:276"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 234935199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 51,
+            "name": "no pudimos acceder y seguimos en la misma url sin éxito \"https://cs.uns.edu.ar/~mll/temp/testing/examen/login.html\"",
+            "match": {
+              "location": "tests\\steps\\homepage.steps.js:287"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 245599000
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "login-del-usuario",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Login del usuario",
+    "tags": [],
+    "uri": "tests\\features\\homepage.feature"
+  }
+]
